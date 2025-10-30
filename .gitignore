@@ -1,0 +1,9 @@
+# Content from the remote repository
+*.o
+*.a
+
+# Your content from the local commit
+/problem-3/venv/
+/problem-4/venv/
+/.idea
+/.vscode
